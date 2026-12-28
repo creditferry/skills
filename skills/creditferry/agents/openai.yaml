@@ -1,0 +1,4 @@
+interface:
+  display_name: "CreditFerry"
+  short_description: "Add wallets, usage charges, and subscription credits"
+  default_prompt: "Use $creditferry to integrate prepaid credits into my app and test payment retries."
